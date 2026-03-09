@@ -25,7 +25,7 @@ bot     = TelegramClient("bot_session", API_ID, API_HASH)
 pending: dict[int, dict] = {}
 timers: dict[int, asyncio.TimerHandle] = {}
 processing: set[int] = set()
-ADMIN_ID = 914022105
+ADMIN_IDS = {914022105, 6438346836}
 users: set[int] = set()  # все пользователи бота
 broadcast_waiting: set[int] = set()  # ожидаем текст рассылки
 
